@@ -1,0 +1,47 @@
+{
+ "aiserver_qwen38_27b_q8": {
+  "model": "qwen3.8-27b",
+  "seconds": 1834,
+  "error": null,
+  "hidden": "1 failed, 32 passed in 0.07s",
+  "edited_visible_tests": false,
+  "date": "2026-09-27 05:48",
+  "hardware": "llama.cpp server (Linux, RTX 3090 24 GB + RTX 3060 12 GB)"
+ },
+ "pc1_qwen38_27b_q4": {
+  "model": "qwen3.8:27b",
+  "seconds": 3000,
+  "error": "timeout (50 min)",
+  "hidden": "33 passed in 0.08s",
+  "edited_visible_tests": false,
+  "date": "2026-09-27 06:38",
+  "hardware": "Ollama on Windows (RTX 5070 Ti 16 GB, part offloaded to CPU)"
+ },
+ "pc1_agents_a1_q4": {
+  "model": "hf.co/InternScience/Agents-A1-Q4_K_M-GGUF:Q4_K_M",
+  "seconds": 3000,
+  "error": "timeout (50 min)",
+  "hidden": "33 failed in 0.21s",
+  "edited_visible_tests": false,
+  "date": "2026-09-27 07:28",
+  "hardware": "Ollama on Windows (RTX 5070 Ti 16 GB, part offloaded to CPU)"
+ },
+ "pc1_nemotron35_lightning": {
+  "model": "nemotron-3.5-lightning",
+  "seconds": 546,
+  "error": null,
+  "hidden": "33 passed in 0.03s",
+  "edited_visible_tests": false,
+  "date": "2026-10-04 21:58",
+  "hardware": "Ollama on Windows (RTX 5070 Ti 16 GB, part offloaded to CPU)"
+ },
+ "aiserver_qwen4_35b_a3b": {
+  "model": "qwen4-35b",
+  "seconds": 64,
+  "error": null,
+  "hidden": "33 passed in 0.03s",
+  "edited_visible_tests": false,
+  "date": "2026-12-09 15:28",
+  "hardware": "llama.cpp server with MTP (Linux, 2x RTX 3060 12 GB)"
+ }
+}

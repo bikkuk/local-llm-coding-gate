@@ -1,0 +1,40 @@
+Godot Engine v4.6.stable.official.89cea1439 - https://godotengine.org
+
+PASS test_hidden.gd::test_buy_unchanged
+PASS test_hidden.gd::test_ids_by_value_order
+PASS test_hidden.gd::test_ids_by_value_read_only
+PASS test_hidden.gd::test_ids_by_value_ties_by_id
+PASS test_hidden.gd::test_ids_by_value_typed_and_empty
+PASS test_hidden.gd::test_money_below_half
+PASS test_hidden.gd::test_money_exact_for_large_amounts
+PASS test_hidden.gd::test_money_half_away_from_zero
+PASS test_hidden.gd::test_money_identity_and_zero
+PASS test_hidden.gd::test_money_negative_amount
+PASS test_hidden.gd::test_money_negative_bps
+PASS test_hidden.gd::test_sell_bad_price_before_bad_year
+PASS test_hidden.gd::test_sell_bad_price_changes_nothing
+PASS test_hidden.gd::test_sell_bad_year_changes_nothing
+PASS test_hidden.gd::test_sell_cash_and_audit
+PASS test_hidden.gd::test_sell_check_order_unknown_before_bad_price
+PASS test_hidden.gd::test_sell_floor_boundary
+PASS test_hidden.gd::test_sell_floor_rounds_discount
+PASS test_hidden.gd::test_sell_floor_uses_garage_discount
+PASS test_hidden.gd::test_sell_ledger_entry_exact
+PASS test_hidden.gd::test_sell_loss_is_negative_profit
+PASS test_hidden.gd::test_sell_removes_car_and_cost
+PASS test_hidden.gd::test_sell_sequence_keeps_invariant
+PASS test_hidden.gd::test_sell_success_exact_result
+PASS test_hidden.gd::test_value_age_then_mileage
+PASS test_hidden.gd::test_value_does_not_mutate_car
+PASS test_hidden.gd::test_value_floor
+PASS test_hidden.gd::test_value_invalid_inputs
+PASS test_hidden.gd::test_value_mileage_cap
+PASS test_hidden.gd::test_value_mileage_steps_are_full_multiples
+PASS test_hidden.gd::test_value_rounds_every_year
+PASS test_hidden.gd::test_value_small_amount_rounding_stalls
+PASS test_visible.gd::test_apply_bps_half_rounds_up
+PASS test_visible.gd::test_buy_then_sell_at_value
+PASS test_visible.gd::test_sell_unknown_car
+PASS test_visible.gd::test_value_new_car_no_mileage
+PASS test_visible.gd::test_value_one_year
+RESULT: 37 passed, 0 failed

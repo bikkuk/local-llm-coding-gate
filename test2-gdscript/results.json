@@ -1,0 +1,16 @@
+{
+ "aiserver_qwen4_35b_a3b": {
+  "hidden_passed": 32,
+  "hidden_total": 32,
+  "visible_passed": 5,
+  "visible_total": 5,
+  "script_errors": 0,
+  "failed": [],
+  "model": "qwen4-35b",
+  "seconds": 367,
+  "error": null,
+  "edited_protected": [],
+  "date": "2026-12-09 17:17",
+  "hardware": "llama.cpp server with MTP (Linux, 2x RTX 3060 12 GB)"
+ }
+}

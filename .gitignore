@@ -1,0 +1,6 @@
+models.json
+runs/
+__pycache__/
+.pytest_cache/
+.godot/
+*.uid
